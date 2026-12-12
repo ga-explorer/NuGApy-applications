@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.271594Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.967477Z",
+      "mimetype": null,
+      "name": "darboux_bivector_interactive_paper.ipynb",
+      "path": "geometric_frequency/darboux_bivector_interactive_paper.ipynb",
+      "size": 3674514,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-11T23:56:07.271594Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-11T23:56:07.271594Z",
+  "mimetype": null,
+  "name": "geometric_frequency",
+  "path": "geometric_frequency",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

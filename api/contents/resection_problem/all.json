@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.282435Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.992740Z",
+      "mimetype": null,
+      "name": "resection_problem_interactive_paper.ipynb",
+      "path": "resection_problem/resection_problem_interactive_paper.ipynb",
+      "size": 2160926,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.287271Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.669854Z",
+      "mimetype": "text/x-python",
+      "name": "resection_problem_interactive_paper.py",
+      "path": "resection_problem/resection_problem_interactive_paper.py",
+      "size": 112617,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.282207Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.665192Z",
+      "mimetype": "text/markdown",
+      "name": "README.md",
+      "path": "resection_problem/README.md",
+      "size": 2088,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-11T23:56:07.283478Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-11T23:56:07.283478Z",
+  "mimetype": null,
+  "name": "resection_problem",
+  "path": "resection_problem",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

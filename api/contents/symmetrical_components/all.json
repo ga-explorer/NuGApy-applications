@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.292668Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.999477Z",
+      "mimetype": null,
+      "name": "symmetrical_components_interactive_paper.ipynb",
+      "path": "symmetrical_components/symmetrical_components_interactive_paper.ipynb",
+      "size": 906573,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.292473Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.800951Z",
+      "mimetype": "text/markdown",
+      "name": "README.md",
+      "path": "symmetrical_components/README.md",
+      "size": 6760,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-11T23:56:07.292668Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-11T23:56:07.292668Z",
+  "mimetype": null,
+  "name": "symmetrical_components",
+  "path": "symmetrical_components",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.279983Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.620881Z",
+      "mimetype": "text/x-python",
+      "name": "hga_rt.py",
+      "path": "image_method/hga_rt.py",
+      "size": 29269,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.279494Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.619730Z",
+      "mimetype": "text/markdown",
+      "name": "README.md",
+      "path": "image_method/README.md",
+      "size": 3648,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.280264Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.975477Z",
+      "mimetype": null,
+      "name": "image_method_interactive_paper.ipynb",
+      "path": "image_method/image_method_interactive_paper.ipynb",
+      "size": 745313,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.279772Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.620372Z",
+      "mimetype": "text/x-python",
+      "name": "hga_bench.py",
+      "path": "image_method/hga_bench.py",
+      "size": 8739,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-11T23:56:07.280264Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-11T23:56:07.280264Z",
+  "mimetype": null,
+  "name": "image_method",
+  "path": "image_method",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

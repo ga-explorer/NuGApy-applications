@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.266817Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.505665Z",
+      "mimetype": "text/markdown",
+      "name": "README.md",
+      "path": "ga_for_conics/README.md",
+      "size": 2008,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.271203Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.510355Z",
+      "mimetype": "text/x-python",
+      "name": "nuga_support.py",
+      "path": "ga_for_conics/nuga_support.py",
+      "size": 22950,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-11T23:56:07.267089Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T23:56:05.938419Z",
+      "mimetype": null,
+      "name": "ga_for_conics_interactive_paper.ipynb",
+      "path": "ga_for_conics/ga_for_conics_interactive_paper.ipynb",
+      "size": 1816598,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-11T23:56:07.267478Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-11T23:56:07.267478Z",
+  "mimetype": null,
+  "name": "ga_for_conics",
+  "path": "ga_for_conics",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
